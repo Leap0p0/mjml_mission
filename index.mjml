@@ -41,7 +41,7 @@
 <!-- ========== HERO (GIF) ========== -->
 <mj-section background-color="#fff5dc">
   <mj-column width="100%">
-    <mj-image src="./image/gif-intro.gif" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Brèves de chèvre - Bonnes fêtes !" width="640px" />
+    <mj-image src="./image/gif-intro copy.gif" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Brèves de chèvre - Bonnes fêtes !" width="640px" />
   </mj-column>
 </mj-section>
 
@@ -173,7 +173,7 @@
 
 <mj-section background-color="#ffffff">
   <mj-column width="100%">
-    <mj-image src="./image/gif-plateau.gif" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Plateau de fromages de chèvre" width="640px" />
+    <mj-image src="./image/gif-plateau copy.gif" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Plateau de fromages de chèvre" width="640px" />
   </mj-column>
 </mj-section>
 

@@ -13,6 +13,11 @@
     <mj-style inline="inline">
       a { color: inherit; }
     </mj-style>
+    <mj-style>
+      @media only screen and (max-width:480px) {
+        img.title-img, .title-img img { width:75% !important; margin:0 auto !important; }
+      }
+    </mj-style>
   </mj-head>
 
   <mj-body background-color="#f6e4b6" width="640px">
@@ -74,7 +79,7 @@
 <!-- ========== APÉRITIF EN 15 MIN ========== -->
 <mj-section background-color="#ffffff" padding="10px 0 0">
   <mj-column width="100%">
-    <mj-image padding-left="10px" padding-right="10px"  src="./image/aperitif-15-min.png" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Un apéritif prêt en 15 min - Recette" width="435px" />
+    <mj-image padding-left="10px" padding-right="10px"  css-class="title-img" src="./image/aperitif-15-min.png" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Un apéritif prêt en 15 min - Recette" width="435px" />
   </mj-column>
 </mj-section>
 
@@ -115,7 +120,7 @@
 <!-- ========== VERRINES POUR L'ENTRÉE ========== -->
 <mj-section background-color="#fff5dc" padding="10px 0 0">
   <mj-column width="100%">
-    <mj-image padding-left="10px" padding-right="10px"  src="./image/terrine-texte.png" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Des verrines pour l'entrée - Recettes" width="434px" />
+    <mj-image padding-left="10px" padding-right="10px"  css-class="title-img" src="./image/terrine-texte.png" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Des verrines pour l'entrée - Recettes" width="434px" />
   </mj-column>
 </mj-section>
 
@@ -156,7 +161,7 @@
 <!-- ========== PLATEAU 100% CHÈVRE ========== -->
 <mj-section background-color="#ffffff" padding="10px 0 0">
   <mj-column width="100%">
-    <mj-image padding-left="10px" padding-right="10px"  src="./image/plateau-chèvre-texte-2.png" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Un plateau 100% chèvre ! - Recette" width="435px" />
+    <mj-image padding-left="10px" padding-right="10px"  css-class="title-img" src="./image/plateau-chèvre-texte-2.png" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Un plateau 100% chèvre ! - Recette" width="435px" />
   </mj-column>
 </mj-section>
 
@@ -197,7 +202,7 @@
 <!-- ========== UNE TOUCHE DE FRAÎCHEUR ========== -->
 <mj-section background-color="#fff5dc" padding="10px 0 0">
   <mj-column width="100%">
-    <mj-image padding-left="10px" padding-right="10px" src="./image/touche-fraicheur-texte.png" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Une touche de fraîcheur pour terminer" width="433px" />
+    <mj-image padding-left="10px" padding-right="10px" css-class="title-img" src="./image/touche-fraicheur-texte.png" href="https://www.soignon.fr/recettes-fromage-chevre/" alt="Une touche de fraîcheur pour terminer" width="433px" />
   </mj-column>
 </mj-section>
 
@@ -238,7 +243,7 @@
 <!-- ========== JOW ========== -->
 <mj-section background-color="#d72630" padding="20px 0 0">
   <mj-column width="100%">
-    <mj-image padding-left='10px' padding-right='10px' src="./image/jow-title.png" href="https://jow.fr/" alt="Encore + d'idées festives sur Jow" width="412px" />
+    <mj-image padding-left='10px' padding-right='10px' css-class="title-img" src="./image/jow-title.png" href="https://jow.fr/" alt="Encore + d'idées festives sur Jow" width="412px" />
   </mj-column>
 </mj-section>
 
